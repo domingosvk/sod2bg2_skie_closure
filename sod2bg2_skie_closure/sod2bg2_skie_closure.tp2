@@ -3,6 +3,7 @@ AUTHOR ~domingo, ChatGPT~
 VERSION ~0.9.1 beta~
 
 LANGUAGE ~English~ ~english~ ~sod2bg2_skie_closure/tra/english.tra~
+LANGUAGE ~Russian (by Jarly)~ ~russian~ ~sod2bg2_skie_closure/tra/russian.tra~
 
 BEGIN ~SoD to BG2: Skie Closure~
 
