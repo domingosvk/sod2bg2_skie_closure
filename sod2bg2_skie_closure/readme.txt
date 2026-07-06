@@ -1,9 +1,11 @@
 BG: Siege of Dragonspear -> BG2 Skie Silvershield Resolution / Closure.
 Mod for Baldur's Gate 2: Enhanced Edition and EET
 
-version: 0.9.1 beta
+version: 0.9.2 beta
 
 This mod is released as a functional beta.
+
+Russian translation by Jarly117
 
 
 Scope:
